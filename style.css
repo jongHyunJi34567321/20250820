@@ -89,6 +89,10 @@ h2::after {
     /* 둥근 정도 */
 }
 
+.badge-lg:hover {
+    transform: scale(1.05);
+    /* 1.05 추천 */
+}
 
 
 
